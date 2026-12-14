@@ -1,0 +1,24 @@
+# Only explicitly listed application files are eligible for publication.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/README.ko.md
+!/requirements.txt
+!/cli.py
+!/gui.py
+!/gui_app.py
+!/i18n.py
+!/i18n_data.py
+!/launcher.py
+!/theme.py
+!/실행.vbs
+!/음성분리GUI.bat
+!/lib/
+!/lib/__init__.py
+!/lib/audio.py
+!/lib/common.py
+!/lib/convert.py
+!/lib/demucs_wrapper.py
+!/lib/layout.py
+!/lib/stems.py
