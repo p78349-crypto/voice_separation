@@ -1,4 +1,4 @@
-# voice-separation-gui v0.2
+# voice-separation-gui v0.3
 
 [한국어 문서 (Korean)](./README.ko.md)
 

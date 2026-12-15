@@ -1,4 +1,4 @@
-# voice-separation-gui v0.2
+# voice-separation-gui v0.3
 
 FFmpeg와 Demucs(`htdemucs_6s`)를 사용해 로컬 PC에서 영상의 오디오를 분리하고, 보컬·반주(2트랙) 또는 보컬·악기별(6트랙) WAV로 추출하는 경량 Python GUI 도구입니다.
 
