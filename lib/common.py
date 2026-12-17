@@ -3,11 +3,14 @@ from __future__ import annotations
 import os
 import shutil
 import subprocess
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
 
 def project_root() -> Path:
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
     return Path(__file__).resolve().parents[1]
 
 
@@ -17,6 +20,10 @@ def find_ffmpeg(search_root: Path | None = None) -> str | None:
         return env
 
     roots = [search_root] if search_root else [project_root(), project_root().parent]
+    if getattr(sys, "frozen", False):
+        meipass = getattr(sys, "_MEIPASS", None)
+        if meipass:
+            roots.append(Path(meipass))
     rel_paths = [
         Path("ffmpeg/ffmpeg-8.1-full_build/bin/ffmpeg.exe"),
         Path("ffmpeg/ffmpeg-8.1-full_build/bin/ffmpeg"),

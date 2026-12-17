@@ -22,3 +22,5 @@
 !/lib/demucs_wrapper.py
 !/lib/layout.py
 !/lib/stems.py
+!/packaging_vs/
+!/packaging_vs/build.ps1
